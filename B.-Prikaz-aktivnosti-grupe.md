@@ -1,0 +1,5 @@
+TO DO
+# Plan rada
+# Tablica aktivnosti
+# Dijagram pregleda promjena
+# Kjučni izazovi i rješenja
