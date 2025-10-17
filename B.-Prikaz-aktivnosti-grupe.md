@@ -22,8 +22,9 @@ Jedna osoba iz svake upoge piše dokuentaciju za svoju ulogu.
 * Dokumentacija i version control preko Github-a
 * Najvjerojatniji kandidat je web aplikacija s backendom u node.js ( možda i next.js ovisi o kompleksnosti projekta) + frontend React.js + spremanje podataka pomoću neke baze podataka (relacijska ili noSQL) 
 
-Najveći prioritet za početak nam je napraviti login page.  
+Najveći prioritet za početak nam je napraviti login page. Zato smo se svi zadužili napraviti login page do četvrtka 23.10., pri čemu je u planirano vrijeme uključeno i učenje tehnologija koje ćemo koristiti za njezinu implementaciju.
 
+***
 
 
 # Plan rada
