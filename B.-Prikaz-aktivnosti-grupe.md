@@ -18,6 +18,12 @@ Jedna osoba iz svake upoge piše dokuentaciju za svoju ulogu.
 * Prisustvovali: N. Mujo, F. Juričić, F. Jengić, E. Kitonić, E. Zebić, D. Zaninović
 * Tema sastanka: Odredili funkcijske i nefunkcijske zahtjeve, napravili plan rada za idući tjedan.
 
+### Odabrane tehnologije
+* Dokumentacija i version control preko Github-a
+* Najvjerojatniji kandidat je web aplikacija s backendom u node.js ( možda i next.js ovisi o kompleksnosti projekta) + frontend React.js + spremanje podataka pomoću neke baze podataka (relacijska ili noSQL) 
+
+Najveći prioritet za početak nam je napraviti login page.  
+
 
 
 # Plan rada
