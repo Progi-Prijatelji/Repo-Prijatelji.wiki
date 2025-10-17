@@ -1,12 +1,20 @@
 TO DO
 # Dnevnik sastajanja
-1. sastanak
-* Datum: 15.10.2025.
+## Sastanak 15.10.2025.
+* Vrijeme: 15:00 - 15:30.
 * Prisustvovali: N. Mujo, F. Juričić, F. Jengić, E. Kitonić, E. Zebić, D. Zaninović
 * Tema sastanka: Grupa se uživo sastala, napravila Discord server i uspješno raspodjelila uloge.
+### Uloge
+* Frontend: Dora i Nikša
+* Backend: Eva i Filip
+* Database: Ema i Fran
 
-2. sastanak
-* Datum: 16.10.2025.
+Jedna osoba iz svake upoge piše dokuentaciju za svoju ulogu.
+
+***
+
+## Sastanak 16.10.2025.
+* Vrijeme: 11:15 - 12:00
 * Prisustvovali: N. Mujo, F. Juričić, F. Jengić, E. Kitonić, E. Zebić, D. Zaninović
 * Tema sastanka: Odredili funkcijske i nefunkcijske zahtjeve, napravili plan rada za idući tjedan.
 
