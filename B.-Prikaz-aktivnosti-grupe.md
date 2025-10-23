@@ -31,7 +31,7 @@ Najveći prioritet za početak nam je napraviti login page. Zato smo se svi zadu
 * Prisustvovali: N. Mujo, F. Juričić, F. Jengić, E. Kitonić, E. Zebić, D. Zaninović
 * Tema sastanka: Nadopunjavanje to do liste, wiki-a i Read Me-a. Rasprava o daljnjem radu na projektu.
 
-
+Nakon razgovora sa asistentima smo odlučili prekinuti sa zadacima koji se tiču kodiranja aplikacije te smo se odlučili fokusirati na popunjenje našeg GitHub repozitorija. To uključuje nadodavanje informacija u README, 
 ***
 
 
