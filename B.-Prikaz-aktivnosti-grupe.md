@@ -26,6 +26,14 @@ Najveći prioritet za početak nam je napraviti login page. Zato smo se svi zadu
 
 ***
 
+## Sastanak 23.10.2025.
+* Vrijeme: 11:30 - 12:15
+* Prisustvovali: N. Mujo, F. Juričić, F. Jengić, E. Kitonić, E. Zebić, D. Zaninović
+* Tema sastanka: Nadopunjavanje to do liste, wiki-a i Read Me-a. Rasprava o daljnjem radu na projektu.
+
+
+***
+
 
 # Plan rada
 # Tablica aktivnosti
