@@ -5,3 +5,4 @@
 | 0.3 | Dodatna analiza funkcionalnih zahtjeva | E. Kitonić, D. Zaninović | 23.10.2025. |
 | 0.4 | Dopunjen README | N. Mujo | 24.10.2025. |
 | 0.5 | Dopunjen opis projektnog zadatka | N. Mujo | 25.10.2025. |
+| 0.6 | UseCase dijagram | E. Zebić | 27.10.2025. |
