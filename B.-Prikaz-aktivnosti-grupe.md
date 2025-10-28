@@ -9,7 +9,7 @@ TO DO
 * Backend: Eva i Filip
 * Database: Ema i Fran
 
-Jedna osoba iz svake grupe piše dokumentaciju za svoj dio.
+Jedna osoba iz svake grupe piše dokumentaciju za dio koji pokriva.
 
 ***
 
