@@ -6,3 +6,4 @@
 | 0.4 | Dopunjen README | N. Mujo | 24.10.2025. |
 | 0.5 | Dopunjen opis projektnog zadatka | N. Mujo | 25.10.2025. |
 | 0.6 | UseCase dijagram | E. Zebić | 27.10.2025. |
+| 0.7 | Dopunjen dio o dionicima | F.Jengić | 28.10.2025. |
