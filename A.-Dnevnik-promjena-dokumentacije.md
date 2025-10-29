@@ -7,4 +7,4 @@
 | 0.5 | Dopunjen opis projektnog zadatka | N. Mujo | 25.10.2025. |
 | 0.6 | UseCase dijagram | E. Zebić | 27.10.2025. |
 | 0.7 | Napravljen dio o dionicima sustava | F. Jengić | 28.10.2025. |
-| 0.8 | Napravljeni potrebni sekvencijski dijagrami | F.Juričić | 29.10.2025 |
+| 0.8 | Napravljeni potrebni sekvencijski dijagrami | F. Juričić | 29.10.2025 |
