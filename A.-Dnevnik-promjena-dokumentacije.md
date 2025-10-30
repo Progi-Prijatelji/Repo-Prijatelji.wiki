@@ -1,10 +1,11 @@
 | **Rev.** | **Opis promjene/dodatka** | **Autori** | **Datum** |
 | ------------ | ------------ | ------------ | ------------ |
-| 0.1 | Napravljen predložak| N. Mujo | 13.10.2025. |
-| 0.2 | Analiza zahtjeva | N. Mujo | 16.10.2025. |
+| 0.1 | Napravljen predložak| N. Mujo, E. Kitonić, D. Zaninović, E. Zebić | 13.10.2025. |
+| 0.2 | Analiza zahtjeva | N. Mujo, E. Kitonić, D. Zaninović, E. Zebić, F. Jengić, F. Juričić | 16.10.2025. |
 | 0.3 | Dodatna analiza funkcionalnih zahtjeva | E. Kitonić, D. Zaninović | 23.10.2025. |
 | 0.4 | Dopunjen README | N. Mujo | 24.10.2025. |
 | 0.5 | Dopunjen opis projektnog zadatka | N. Mujo | 25.10.2025. |
 | 0.6 | UseCase dijagram | E. Zebić | 27.10.2025. |
 | 0.7 | Napravljen dio o dionicima sustava | F. Jengić | 28.10.2025. |
 | 0.8 | Napravljeni potrebni sekvencijski dijagrami | F. Juričić | 29.10.2025 |
+| 0.9 | Dodatna analiza nefunkcionalnih zahtjeva | E. Kitonić, D. Zaninović | 30.10.2025. |
