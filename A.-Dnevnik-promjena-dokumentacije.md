@@ -9,3 +9,4 @@
 | 0.7 | Napravljen dio o dionicima sustava | F. Jengić | 28.10.2025. |
 | 0.8 | Napravljeni potrebni sekvencijski dijagrami | F. Juričić | 29.10.2025 |
 | 0.9 | Dodatna analiza nefunkcionalnih zahtjeva | E. Kitonić, D. Zaninović | 30.10.2025. |
+| 1.0 | Opis obrasca uporabe | E. Zebić | 1.11.2025. |
