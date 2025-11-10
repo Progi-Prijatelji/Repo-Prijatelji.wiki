@@ -11,3 +11,5 @@
 | 0.9 | Dodatna analiza nefunkcionalnih zahtjeva | E. Kitonić, D. Zaninović | 30.10.2025. |
 | 1.0 | Opis obrasca uporabe | E. Zebić | 1.11.2025. |
 | 1.1 | Napravljeni UML dijagrami aktivnosti | F. Juričić | 9.11.2025 |
+| 1.2 | Dijagram baze podataka i tablice | E. Zebić | 9.11.2025 |
+| 1.3 | Opis tablica baze podataka | E. Zebić | 10.11.2025 |
