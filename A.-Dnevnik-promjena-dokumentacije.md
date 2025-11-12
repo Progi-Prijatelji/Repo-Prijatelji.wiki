@@ -15,3 +15,4 @@
 | 1.3 | Opis tablica baze podataka | E. Zebić | 10.11.2025 |
 | 1.4 | Opis i obrazloženje odabira arhitekture | F. Jengić | 10.11.2025 |
 | 1.5 | Organizacija sustava na visokoj razini | F. Jengić | 11.11.2025 |
+| 1.6 | Dorađeni sklopovsko-programski zahtjevi | F. Jengić | 11.11.2025 |
