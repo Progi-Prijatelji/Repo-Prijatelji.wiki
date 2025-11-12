@@ -13,5 +13,5 @@
 | 1.1 | Napravljeni UML dijagrami aktivnosti | F. Juričić | 9.11.2025 |
 | 1.2 | Dijagram baze podataka i tablice | E. Zebić | 9.11.2025 |
 | 1.3 | Opis tablica baze podataka | E. Zebić | 10.11.2025 |
-| 1.4 | Opis i obrazloženje odabira arhitekture | F. Jengić | 11.11.2025 |
-| 1.5 | Organizacija sustava na visokoj razini | F. Jengić | 12.11.2025 |
+| 1.4 | Opis i obrazloženje odabira arhitekture | F. Jengić | 10.11.2025 |
+| 1.5 | Organizacija sustava na visokoj razini | F. Jengić | 11.11.2025 |
