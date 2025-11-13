@@ -17,5 +17,3 @@
 | 1.5 | Opis i obrazloženje odabira arhitekture | F. Jengić | 10.11.2025 |
 | 1.6 | Organizacija sustava na visokoj razini | F. Jengić | 11.11.2025 |
 | 1.7 | Dorađeni sklopovsko-programski zahtjevi | F. Jengić | 12.11.2025 |
-| 1.8 | Uređivanje login, home i settins page-a | N. Mujo | 12.11.2025 |
-| 1.9 | Uređivanje login, home i settins page-a | N. Mujo | 13.11.2025 |
