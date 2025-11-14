@@ -17,3 +17,5 @@
 | 1.5 | Opis i obrazloženje odabira arhitekture | F. Jengić | 10.11.2025 |
 | 1.6 | Organizacija sustava na visokoj razini | F. Jengić | 11.11.2025 |
 | 1.7 | Dorađeni sklopovsko-programski zahtjevi | F. Jengić | 12.11.2025 |
+| 1.8 | Nadopunjavanje Opisa projektnog zadatka | N. Mujo | 14.11.2025 |
+| 1.9 | Dodavanje Preslikavanje na radnu platformu | N. Mujo | 14.11.2025 |
