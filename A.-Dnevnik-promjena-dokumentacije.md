@@ -19,3 +19,4 @@
 | 1.7 | Dorađeni sklopovsko-programski zahtjevi | F. Jengić | 12.11.2025 |
 | 1.8 | Nadopunjavanje Opisa projektnog zadatka | N. Mujo | 14.11.2025 |
 | 1.9 | Dodavanje Preslikavanje na radnu platformu | N. Mujo | 14.11.2025 |
+| 1.10 | Dodavanje dijagrama komponenata | F.Juričić | 18.1.2026 |
