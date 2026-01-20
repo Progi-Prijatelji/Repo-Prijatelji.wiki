@@ -37,6 +37,8 @@ Nakon razgovora sa asistentima smo odlučili prekinuti sa zadacima koji se tiču
 
 
 # Plan rada
+<img width="1517" height="625" alt="image" src="https://github.com/user-attachments/assets/56e9ab0b-fc3c-4832-8ce8-836b10426d4e" />
+
 # Tablica aktivnosti
 # Dijagram pregleda promjena
 # Kjučni izazovi i rješenja
