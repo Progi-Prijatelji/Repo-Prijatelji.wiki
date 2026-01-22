@@ -10,7 +10,7 @@
 | 0.8 | Napravljeni potrebni sekvencijski dijagrami | F. Juričić | 29.10.2025 |
 | 0.9 | Dodatna analiza nefunkcionalnih zahtjeva | E. Kitonić, D. Zaninović | 30.10.2025. |
 | 1.0 | Opis obrasca uporabe | E. Zebić | 1.11.2025. |
-| 1.1 | Dijagram stanja | E. Kitonić, D.Zaninović | 5.11.2025 |
+| 1.1 | Dijagram stanja | E. Kitonić, D. Zaninović | 5.11.2025 |
 | 1.2 | Napravljeni UML dijagrami aktivnosti | F. Juričić | 9.11.2025 |
 | 1.3 | Dijagram baze podataka i tablice | E. Zebić | 9.11.2025 |
 | 1.4 | Opis tablica baze podataka | E. Zebić | 10.11.2025 |
@@ -19,5 +19,7 @@
 | 1.7 | Dorađeni sklopovsko-programski zahtjevi | F. Jengić | 12.11.2025 |
 | 1.8 | Nadopunjavanje Opisa projektnog zadatka | N. Mujo | 14.11.2025 |
 | 1.9 | Dodavanje Preslikavanje na radnu platformu | N. Mujo | 14.11.2025 |
-| 1.10 | Dodavanje dijagrama komponenata | F.Juričić | 18.1.2026 |
-| 1.11 | Dodavanje dijagrama razmještaja | F.Juričić | 19.1.2026 |
+| 2.0 | Dodavanje dijagrama komponenata | F. Juričić | 18.1.2026 |
+| 2.1 | Dodavanje dijagrama razmještaja | F. Juričić | 19.1.2026 |
+| 2.2 | Uređivanje specifikacija zahtjeva i baze podataka po realiziranoj stranici | E. Zebić | 22.1.2026 |
+| 2.3 | Uređivanje funkcijskih zahtjeva i dijagrama stanja po realiziranoj stranici | E. Kitonić, D. Zaninović | 22.1.2026 |
