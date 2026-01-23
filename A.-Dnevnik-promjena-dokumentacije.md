@@ -27,3 +27,4 @@
 | 2.5 | Dodan zaključak rada | F. Jengić | 23.1.2026 |
 | 2.6 | Dodan opisi dijagrama komponenata i dijagrama razmještaja | F.Juričić | 22.1.2026|
 | 2.7 | Dodan popis literature | F.Juričić | 23.1.2026 |
+| 2.8 | Dodana tablica aktivnosti i plan rada | F.Juričić | 23.1.2026 |
