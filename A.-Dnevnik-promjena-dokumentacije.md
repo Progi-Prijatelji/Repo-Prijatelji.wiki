@@ -25,3 +25,5 @@
 | 2.3 | Uređivanje funkcijskih zahtjeva i dijagrama stanja po realiziranoj stranici | E. Kitonić, D. Zaninović | 22.1.2026 |
 | 2.4 | Dodane tehnologije za implementaciju aplikacije i ispitivanje programskog rješenja | F. Jengić | 22.1.2026 |
 | 2.5 | Dodan zaključak rada | F. Jengić | 23.1.2026 |
+| 2.6 | Dodan opisi dijagrama komponenata i dijagrama razmještaja | F.Juričić | 22.1.2026|
+| 2.7 | Dodan popis literature | F.Juričić | 23.1.2026 |
