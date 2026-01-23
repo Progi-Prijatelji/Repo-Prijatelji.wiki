@@ -71,4 +71,5 @@ Nakon razgovora sa asistentima smo odlučili prekinuti sa zadacima koji se tiču
 <img width="1200" height="256" alt="evakitonic&#39;s Commits" src="https://github.com/user-attachments/assets/a8012b41-7f83-477f-bad2-fa7848c2cb7e" />
 <img width="1200" height="256" alt="niksamujo1&#39;s Commits" src="https://github.com/user-attachments/assets/0c6dc623-1022-4a0d-856c-5dca86b31077" />
 Budući da Fran Juričić i Filip Jengić nisu pisali programski kod, njihovi grafovi nisu dostupni.
+
 # Kjučni izazovi i rješenja
