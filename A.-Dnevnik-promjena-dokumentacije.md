@@ -23,3 +23,5 @@
 | 2.1 | Dodavanje dijagrama razmještaja | F. Juričić | 19.1.2026 |
 | 2.2 | Uređivanje specifikacija zahtjeva i baze podataka po realiziranoj stranici | E. Zebić | 22.1.2026 |
 | 2.3 | Uređivanje funkcijskih zahtjeva i dijagrama stanja po realiziranoj stranici | E. Kitonić, D. Zaninović | 22.1.2026 |
+| 2.4 | Dodane tehnologije za implementaciju aplikacije i ispitivanje programskog rješenja | F. Jengić | 22.1.2026 |
+| 2.5 | Dodan zaključak rada | F. Jengić | 23.1.2026 |
