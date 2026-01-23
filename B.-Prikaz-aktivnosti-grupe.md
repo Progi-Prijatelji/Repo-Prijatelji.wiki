@@ -72,7 +72,7 @@ Nakon razgovora sa asistentima smo odlučili prekinuti sa zadacima koji se tiču
 <img width="1200" height="256" alt="niksamujo1&#39;s Commits" src="https://github.com/user-attachments/assets/0c6dc623-1022-4a0d-856c-5dca86b31077" />
 Budući da Fran Juričić i Filip Jengić nisu pisali programski kod, njihovi grafovi nisu dostupni.
 
-# Kjučni izazovi i rješenja
+# Ključni izazovi i rješenja
 ## Izazovi
 * 1. Utvrđivanje funkcionalnih zahtjeva i odgovarajuće arhitekture sustava
 * 2. Osposobljavanje API-ja za ocjenjivanje riječnika
