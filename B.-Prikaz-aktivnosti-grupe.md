@@ -66,4 +66,9 @@ Nakon razgovora sa asistentima smo odlučili prekinuti sa zadacima koji se tiču
 | Upoznavanje s Tehnologijom I Alatima | 10h | 4h | 12h | 10h | 9h | 9h |
 | Zakljucak | | | | | | 4h |
 # Dijagram pregleda promjena
+<img width="1200" height="256" alt="doraZanin&#39;s Commits" src="https://github.com/user-attachments/assets/594ab6bb-fc2e-466d-98b5-795080586baa" />
+<img width="1200" height="256" alt="emazebic&#39;s Commits" src="https://github.com/user-attachments/assets/c1516b25-13e1-4351-8e27-f7c1134c584d" />
+<img width="1200" height="256" alt="evakitonic&#39;s Commits" src="https://github.com/user-attachments/assets/a8012b41-7f83-477f-bad2-fa7848c2cb7e" />
+<img width="1200" height="256" alt="niksamujo1&#39;s Commits" src="https://github.com/user-attachments/assets/0c6dc623-1022-4a0d-856c-5dca86b31077" />
+Budući da Fran Juričić i Filip Jengić nisu pisali programski kod, njihovi grafovi nisu dostupni.
 # Kjučni izazovi i rješenja
