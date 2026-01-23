@@ -43,5 +43,6 @@ Nakon razgovora sa asistentima smo odlučili prekinuti sa zadacima koji se tiču
 | **Aktivnost** | **Eva Kitonić** | **Ema Zebić** | **Nikša Mujo** | **Dora Zaninović** | **Fran Juričić** | **Filip Jengić** |
 | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ |
 | Opis Projektnog Zadatka ||| 7 h ||||
+| Funkcionalni Zahtjevi | 1h | | 1h | 1h | | |
 # Dijagram pregleda promjena
 # Kjučni izazovi i rješenja
