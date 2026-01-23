@@ -62,7 +62,6 @@ Nakon razgovora sa asistentima smo odlučili prekinuti sa zadacima koji se tiču
 | Izrada Backenda | 47h | 26h | | | | |
 | Izrada Frontenda | | 20h | 56h | 66h | | |
 | Izrada Baze Podataka | | 1h | | | | |
-| Spajanje s Bazom Podataka | | | 3h | | | |
 | Upoznavanje s Tehnologijom I Alatima | 10h | 4h | 12h | 10h | 9h | 9h |
 | Zakljucak | | | | | | 4h |
 # Dijagram pregleda promjena
