@@ -74,5 +74,11 @@ Budući da Fran Juričić i Filip Jengić nisu pisali programski kod, njihovi gr
 
 # Kjučni izazovi i rješenja
 ## Izazovi
-* 1. Osposobljavanje API-ja za ocjenjivanje riječnika
-* 2. Otežana funkcionalnost napretka učenja
+* 1. Utvrđivanje funkcionalnih zahtjeva i odgovarajuće arhitekture sustava
+* 2. Osposobljavanje API-ja za ocjenjivanje riječnika
+* 3. Otežana funkcionalnost napretka učenja
+
+## Rješenja
+* 1. Redovitom komunikacijom s asistentima i temeljitim proučavanjem dostupne literature uspjeli smo utvrditi potrebne funkcionalne zahtjeve, a zajedničkim timskim raspravama smo se uspjeli dogovoriti o tome kako će izgledati arhitektura našeg sustava.
+* 2. Napravili smo simulaciju ocjenjivanja.
+* 3. U bazi podataka entitetu userword dodali smo vrijednost method.
