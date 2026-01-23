@@ -55,7 +55,7 @@ Nakon razgovora sa asistentima smo odlučili prekinuti sa zadacima koji se tiču
 | Dijagram Baze Podataka | | 3h | | | | |
 | Dijagram Razreda | | | 4h | | | |
 | Dijagrami Stanja | 4h | | | 4h | | |
-| Dijagrami Aktivnosti | | | | | | |
+| Dijagrami Aktivnosti | | | | | 4h | |
 | Dijagrami Komponenanta | | | | | 10h | |
 | Dijagrami Razmještaja | | | | | 3h | |
 | Ispitivanje Programskog Rješenja | | | | | | 12h |
