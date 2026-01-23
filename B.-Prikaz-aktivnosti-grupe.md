@@ -42,3 +42,5 @@ Nakon razgovora sa asistentima smo odlučili prekinuti sa zadacima koji se tiču
 
 
 # Tablica aktivnosti
+# Dijagram pregleda promjena
+# Kjučni izazovi i rješenja
