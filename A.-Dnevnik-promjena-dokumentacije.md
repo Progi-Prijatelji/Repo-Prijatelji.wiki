@@ -30,3 +30,4 @@
 | 2.8 | Dodana tablica aktivnosti i plan rada | F.Juričić | 23.1.2026 |
 | 2.9 | Opisani su ključni izazovi i navedena njihova rješenja | F.Juričić | 23.1.2026 |
 | 3.0 | Dodani su dijagrami pregleda promjena | F.Juričić | 23.1.2026 |
+| 3.1 | Dodana dokumentacija za puštanje u pogon | F. Jengić | 23.1.2026 |
