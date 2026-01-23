@@ -52,7 +52,7 @@ Nakon razgovora sa asistentima smo odlučili prekinuti sa zadacima koji se tiču
 | Opis Sekvencijskih Dijagrama | | | | | 2.5h | |
 | Opis Arhitekture sustava | | | | | | 13h |
 | Opis Baze Podataka | | 1h | | | | |
-| Dijagram Baze Podataka | | | | | | |
+| Dijagram Baze Podataka | | | 3h | | | |
 | Dijagram Razreda | | | 4h | | | |
 | Dijagrami Stanja | 4h | | | 4h | | |
 | Dijagrami Aktivnosti | | | | | | |
