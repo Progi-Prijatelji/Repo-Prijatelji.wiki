@@ -73,3 +73,6 @@ Nakon razgovora sa asistentima smo odlučili prekinuti sa zadacima koji se tiču
 Budući da Fran Juričić i Filip Jengić nisu pisali programski kod, njihovi grafovi nisu dostupni.
 
 # Kjučni izazovi i rješenja
+###Izazovi
+* 1. Osposobljavanje API-ja za ocjenjivanje riječnika
+* 2. Otežana funkcionalnost napretka učenja
