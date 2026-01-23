@@ -42,7 +42,28 @@ Nakon razgovora sa asistentima smo odlučili prekinuti sa zadacima koji se tiču
 # Tablica aktivnosti
 | **Aktivnost** | **Eva Kitonić** | **Ema Zebić** | **Nikša Mujo** | **Dora Zaninović** | **Fran Juričić** | **Filip Jengić** |
 | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ |
-| Opis Projektnog Zadatka ||| 7 h ||||
+| Opis Projektnog Zadatka | | | 7h | | | |
 | Funkcionalni Zahtjevi | 1h | | 1h | 1h | | |
+| Nefunkcionalni Zahtjevi | 1h | | | 1h | | |
+| Opis Dionika | | | | | | 3h |
+| Dijagram Obrazaca Uporabe | | 2h | | | | |
+| Opis Obrazaca Uporabe | | 2h | | | | |
+| Sekvencijski Dijagrami | | | | | 11h | |
+| Opis Sekvencijskih Dijagrama | | | | | 2.5h | |
+| Opis Arhitekture sustava | | | | | | 13h |
+| Opis Baze Podataka | | 1h | | | | |
+| Dijagram Baze Podataka | | | | | | |
+| Dijagram Razreda | | | 4h | | | |
+| Dijagrami Stanja | 4h | | | 4h | | |
+| Dijagrami Aktivnosti | | | | | | |
+| Dijagrami Komponenanta | | | | | 10h | |
+| Dijagrami Razmještaja | | | | | 3h | |
+| Ispitivanje Programskog Rješenja | | | | | | 12h |
+| Izrada Backenda | 47h | 26h | | | | |
+| Izrada Frontenda | | 20h | 56h | 66h | | |
+| Izrada Baze Podataka | | 1h | | | | |
+| Spajanje s Bazom Podataka | | | 3h | | | |
+| Upoznavanje s Tehnologijom I Alatima | 10h | 4h | 12h | 10h | 9h | 9h |
+| Zakljucak | | | | | | 4h |
 # Dijagram pregleda promjena
 # Kjučni izazovi i rješenja
