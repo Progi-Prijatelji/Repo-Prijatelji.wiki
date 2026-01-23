@@ -40,6 +40,7 @@ Nakon razgovora sa asistentima smo odlučili prekinuti sa zadacima koji se tiču
 <img width="1564" height="624" alt="image" src="https://github.com/user-attachments/assets/5fd69f05-5456-4004-8c58-0d2f0a32ee18" />
 
 # Tablica aktivnosti
-| Aktivnost | Eva Kitonić | Ema Zebić | Nikša Mujo | Dora Zaninović | Fran Juričić | Filip Jengić |
+| **Aktivnost** | **Eva Kitonić** | **Ema Zebić** | **Nikša Mujo** | **Dora Zaninović** | **Fran Juričić** | **Filip Jengić** |
+| ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ |
 # Dijagram pregleda promjena
 # Kjučni izazovi i rješenja
